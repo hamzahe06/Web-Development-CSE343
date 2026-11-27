@@ -1,0 +1,26 @@
+### 1. Get all posts
+GET http://localhost:3000/posts
+
+### 2. Create a new post
+POST http://localhost:3000/posts
+Content-Type: application/json
+
+{
+  "title": "Lab 8 Test",
+  "content": "Testing from REST Client"
+}
+
+### 3. Get a single post by ID
+GET http://localhost:3000/posts/2
+
+### 4. Update an existing post
+PUT http://localhost:3000/posts/2
+Content-Type: application/json
+
+{
+  "title": "Lab 8 Updated",
+  "content": "Updated post content"
+}
+
+### 5. Delete a post
+DELETE http://localhost:3000/posts/2
